@@ -1,0 +1,42 @@
+{
+  "name": "motion-forge",
+  "version": "1.0.0",
+  "description": "Local motion design studio for reference analysis, reusable shots and frame-accurate video production",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "scripts": {
+    "dev": "tsx server/index.ts --dev",
+    "build": "tsc --noEmit && vite build",
+    "start": "vite build && tsx server/index.ts",
+    "serve": "tsx server/index.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "studio": "tsx server/cli.ts",
+    "smoke": "tsx tests/smoke.ts",
+    "test:video": "tsx tests/browser.ts"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.484",
+    "@remotion/player": "4.0.484",
+    "@remotion/renderer": "4.0.484",
+    "esbuild": "^0.27.3",
+    "express": "^5.2.1",
+    "lucide-react": "^0.577.0",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.484",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "playwright-core": "^1.58.0",
+    "tsx": "^4.21.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1"
+  }
+}

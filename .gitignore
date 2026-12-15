@@ -1,0 +1,17 @@
+node_modules/
+dist/
+projects/
+out/
+public/media/
+.motion-forge/
+*.log
+.env*
+!.env.example
+.cache/
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.tsbuildinfo
